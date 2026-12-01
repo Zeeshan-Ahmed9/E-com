@@ -6,7 +6,7 @@ interface AnnouncementMarqueeProps {
 }
 
 export function AnnouncementMarquee({
-  text = "Assalamu Alaikum! 🚚 FREE delivery all over Pakistan 🇵🇰 • 100% Cash on Delivery Available ✨ • 7-Day Easy Replacement",
+  text = "🚚 Fast Nationwide Delivery (5-7 Working Days) • 100% Cash on Delivery Available ✨ • 7-Day Easy Replacement",
 }: AnnouncementMarqueeProps) {
   const items = Array(6).fill(text);
 

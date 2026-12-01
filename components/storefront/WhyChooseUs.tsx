@@ -17,8 +17,8 @@ export function WhyChooseUs() {
     },
     {
       icon: Truck,
-      title: "Free Fast Shipping",
-      description: "Free nationwide delivery on all items delivered within 5–7 working days.",
+      title: "Fast Nationwide Shipping",
+      description: "Reliable nationwide delivery on all items delivered within 5–7 working days.",
     },
   ];
 

@@ -8,7 +8,7 @@ import { Analytics } from "@vercel/analytics/next";
 export const metadata: Metadata = {
   title: "ZappMart — Online Shopping in Pakistan | Cash on Delivery",
   description:
-    "Trending lifestyle products, gadgets, home & kitchen essentials with 100% Cash on Delivery across Pakistan.",
+    "Trending lifestyle products, gadgets, home & kitchen essentials with Cash on Delivery across Pakistan.",
   icons: {
     icon: "/cartlogo.png",
   },

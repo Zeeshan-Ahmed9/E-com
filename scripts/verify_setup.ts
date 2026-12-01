@@ -86,7 +86,7 @@ async function verifyAll() {
       postalCode: "75400",
       orderNotes: "Please call before delivery",
       subtotal: 3850.0,
-      shippingFee: 0.0, // Free shipping
+      shippingFee: 199.0, // Standard delivery fee
       totalAmount: 3850.0,
       paymentMethod: PaymentMethod.COD,
       orderStatus: OrderStatus.PENDING,

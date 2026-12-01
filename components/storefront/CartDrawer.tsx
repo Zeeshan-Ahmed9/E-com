@@ -47,7 +47,7 @@ export function CartDrawer() {
       .map((item, i) => `${i + 1}. *${item.name}* (Qty: ${item.quantity}) - ${formatPKR(item.price * item.quantity)}`)
       .join("\n");
 
-    const message = `Hello ZappMart! I would like to place an order via WhatsApp:\n\n${itemList}\n\n*Total Amount:* ${formatPKR(currentSubtotal)}\n*Shipping:* FREE NATIONWIDE (5-7 Working Days)\n*Payment Method:* 100% Cash on Delivery\n\nPlease confirm my order.`;
+    const message = `Hello ZappMart! I would like to place an order via WhatsApp:\n\n${itemList}\n\n*Total Amount:* ${formatPKR(currentSubtotal + 199)}\n*Shipping:* Rs. 199 Nationwide (5-7 Working Days)\n*Payment Method:* Cash on Delivery\n\nPlease confirm my order.`;
 
     window.open(`https://wa.me/923302867560?text=${encodeURIComponent(message)}`, "_blank");
   };
@@ -79,19 +79,16 @@ export function CartDrawer() {
           </button>
         </div>
 
-        {/* Free Shipping Progress Indicator */}
-        <div className="bg-emerald-50/80 px-5 py-3 border-b border-emerald-100 space-y-1.5">
-          <div className="flex items-center justify-between text-xs font-bold text-emerald-900">
+        {/* Nationwide Delivery Indicator */}
+        <div className="bg-neutral-50 px-5 py-3 border-b border-neutral-100 space-y-1.5">
+          <div className="flex items-center justify-between text-xs font-bold text-neutral-900">
             <span className="flex items-center gap-1.5">
-              <Truck className="w-4 h-4 text-emerald-600" />
-              <span>FREE Nationwide Delivery Unlocked!</span>
+              <Truck className="w-4 h-4 text-[#FF4D2E]" />
+              <span>Standard Nationwide Delivery (5-7 Days)</span>
             </span>
-            <span className="text-[10px] bg-emerald-600 text-white font-extrabold px-2 py-0.2 rounded-full">
-              100% FREE
+            <span className="text-[11px] bg-neutral-900 text-white font-extrabold px-2 py-0.5 rounded-full">
+              Rs. 199
             </span>
-          </div>
-          <div className="w-full h-1.5 bg-emerald-200/60 rounded-full overflow-hidden">
-            <div className="w-full h-full bg-emerald-600 rounded-full" />
           </div>
         </div>
 
@@ -234,7 +231,7 @@ export function CartDrawer() {
 
             <div className="flex items-center justify-between text-xs text-neutral-500">
               <span>Nationwide Shipping</span>
-              <span className="text-emerald-600 font-bold uppercase text-[11px]">FREE (5-7 Days)</span>
+              <span className="text-neutral-900 font-bold font-sans text-xs">Rs. 199</span>
             </div>
 
             {/* Primary Checkout Button */}

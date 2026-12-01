@@ -209,7 +209,7 @@ export function serializeStoreSetting(setting: any) {
     storeName: String(setting.storeName || "ZappMart"),
     announcementText: String(
       setting.announcementText ||
-      "FREE DELIVERY ACROSS PAKISTAN (5-7 WORKING DAYS) • 100% CASH ON DELIVERY AVAILABLE • FLAT 15% OFF"
+      "🚚 Fast Nationwide Delivery (5-7 Working Days) • 100% Cash on Delivery Available ✨ • 7-Day Easy Replacement"
     ),
     marqueeSpeed: Number(setting.marqueeSpeed || 20),
     whatsappNumber: String(setting.whatsappNumber || "923302867560"),

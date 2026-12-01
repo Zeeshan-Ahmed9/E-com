@@ -124,7 +124,7 @@ export function CheckoutForm({ buyNowProduct }: CheckoutFormProps = {}) {
       ? totalItems()
       : effectiveItems.reduce((acc, i) => acc + i.quantity, 0);
 
-  const shippingFee = 0; // Free delivery
+  const shippingFee = 199; // Standard delivery charges
   const totalAmount = currentSubtotal + shippingFee;
 
   if (mounted && effectiveItems.length === 0) {
@@ -222,7 +222,7 @@ export function CheckoutForm({ buyNowProduct }: CheckoutFormProps = {}) {
       }\n*Phone:* ${formData.customerPhone || "N/A"}\n*City:* ${formData.city || "Karachi"
       }\n*Address:* ${formData.shippingAddress || "N/A"}\n\n*Order Items:*\n${itemList}\n\n*Total:* ${formatPKR(
         totalAmount
-      )}\n*Shipping:* FREE (5-7 Days)\n*Payment:* Cash on Delivery\n\nPlease confirm availability and booking.`;
+      )}\n*Shipping:* Rs. 199 (5-7 Days)\n*Payment:* Cash on Delivery\n\nPlease confirm availability and booking.`;
 
     window.open(`https://wa.me/923302867560?text=${encodeURIComponent(text)}`, "_blank");
   };
@@ -428,13 +428,13 @@ export function CheckoutForm({ buyNowProduct }: CheckoutFormProps = {}) {
                 </span>
               </div>
 
-              {/* 100% Cash on Delivery & Free Shipping Notice */}
+              {/* Cash on Delivery Notice */}
               <div className="mt-4 p-3.5 bg-neutral-50 border border-neutral-200 rounded-md text-[11px] text-neutral-800 leading-relaxed">
                 <div className="flex items-start gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                   <div>
                     <strong className="font-bold text-neutral-950 block mb-0.5">
-                      100% Cash on Delivery & Free Nationwide Shipping
+                      100% Cash on Delivery Nationwide
                     </strong>
                     No advance payment required. You only pay the full amount of{" "}
                     <strong>{formatPKR(totalAmount)}</strong> in cash to the courier rider upon delivery at your doorstep.
@@ -543,8 +543,8 @@ export function CheckoutForm({ buyNowProduct }: CheckoutFormProps = {}) {
 
             <div className="flex justify-between text-neutral-600 items-center">
               <span>Nationwide Shipping</span>
-              <span className="bg-emerald-50 text-emerald-700 text-[10px] font-extrabold px-2 py-0.5 rounded uppercase tracking-wider">
-                FREE (5-7 Days)
+              <span className="font-semibold text-neutral-900 font-sans">
+                {formatPKR(shippingFee)}
               </span>
             </div>
 
@@ -561,7 +561,7 @@ export function CheckoutForm({ buyNowProduct }: CheckoutFormProps = {}) {
                   Total Amount
                 </span>
                 <span className="text-[10px] text-neutral-400">
-                  Including all taxes & free shipping
+                  Including all taxes & delivery charges
                 </span>
               </div>
               <span className="text-xl font-extrabold text-neutral-950 font-sans">
@@ -576,7 +576,7 @@ export function CheckoutForm({ buyNowProduct }: CheckoutFormProps = {}) {
           <div className="flex flex-col items-center justify-center p-2 bg-white rounded border border-neutral-100">
             <Truck className="w-4 h-4 text-neutral-800 mb-1" />
             <span className="font-bold text-[11px] text-neutral-900 uppercase">
-              Free Delivery
+              Fast Delivery
             </span>
             <span className="text-[10px] text-neutral-400">5-7 Working Days</span>
           </div>

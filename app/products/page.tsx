@@ -112,7 +112,7 @@ export default async function AllProductsPage() {
           <div className="flex flex-col items-center p-4 rounded-lg bg-neutral-50">
             <Truck className="w-6 h-6 text-neutral-900 mb-2" />
             <h4 className="text-xs font-bold uppercase tracking-wider text-neutral-900">
-              Free Delivery Nationwide
+              Fast Delivery Nationwide
             </h4>
             <p className="text-[11px] text-neutral-500 mt-0.5">
               Dispatched within 24h • Delivered in 5-7 working days
@@ -125,7 +125,7 @@ export default async function AllProductsPage() {
               Cash on Delivery (COD)
             </h4>
             <p className="text-[11px] text-neutral-500 mt-0.5">
-              100% Cash on Delivery • Free Nationwide Shipping
+              100% Cash on Delivery Across Pakistan
             </p>
           </div>
 

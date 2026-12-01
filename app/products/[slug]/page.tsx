@@ -146,7 +146,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
             <div className="flex items-center gap-3 p-3 bg-neutral-50 rounded-lg">
               <Truck className="w-5 h-5 text-neutral-900 shrink-0" />
               <div>
-                <h4 className="text-xs font-bold text-neutral-900 uppercase">Free Shipping</h4>
+                <h4 className="text-xs font-bold text-neutral-900 uppercase">Fast Shipping</h4>
                 <p className="text-[11px] text-neutral-500">Delivered in 5-7 working days</p>
               </div>
             </div>

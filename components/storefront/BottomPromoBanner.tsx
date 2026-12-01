@@ -17,7 +17,7 @@ export function BottomPromoBanner() {
         </h2>
 
         <p className="text-sm sm:text-base text-white/90 max-w-xl mx-auto font-normal">
-          Enjoy 100% Free Nationwide Delivery and Cash on Delivery on all orders.
+          Enjoy reliable Nationwide Delivery and 100% Cash on Delivery on all orders.
         </p>
 
         <div className="pt-2">

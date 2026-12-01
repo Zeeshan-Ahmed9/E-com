@@ -49,7 +49,7 @@ export function FlashSaleCountdown() {
               </span>
             </div>
             <p className="text-[11px] text-neutral-400">
-              Valid on all multi-category essentials across Pakistan with Free Shipping!
+              Valid on all multi-category essentials across Pakistan with Cash on Delivery!
             </p>
           </div>
         </div>

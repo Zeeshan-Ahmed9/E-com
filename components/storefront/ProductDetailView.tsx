@@ -134,7 +134,7 @@ export function ProductDetailView({ product }: ProductDetailProps) {
   };
 
   const handleOrderWhatsApp = () => {
-    const message = `Hello ZappMart! I would like to order *${product.name}* (${quantity} item${quantity > 1 ? "s" : ""}) for *${formatPKR(salePrice * quantity)}* via 100% Cash on Delivery.\n\nProduct Link: ${window.location.href}\n\nPlease confirm availability and dispatch!`;
+    const message = `Hello ZappMart! I would like to order *${product.name}* (${quantity} item${quantity > 1 ? "s" : ""}) for *${formatPKR(salePrice * quantity)}* via Cash on Delivery.\n\nProduct Link: ${window.location.href}\n\nPlease confirm availability and dispatch!`;
     window.open(`https://wa.me/923302867560?text=${encodeURIComponent(message)}`, "_blank");
   };
 
@@ -197,8 +197,8 @@ export function ProductDetailView({ product }: ProductDetailProps) {
             >
               <Heart
                 className={`w-5 h-5 transition-colors ${isWishlisted
-                    ? "text-red-500 fill-red-500"
-                    : "text-neutral-500 hover:text-black"
+                  ? "text-red-500 fill-red-500"
+                  : "text-neutral-500 hover:text-black"
                   }`}
               />
             </motion.button>
@@ -222,8 +222,8 @@ export function ProductDetailView({ product }: ProductDetailProps) {
                   whileTap={{ scale: 0.94 }}
                   onClick={() => setSelectedImageIndex(idx)}
                   className={`relative w-20 h-20 rounded-xl overflow-hidden shrink-0 border-2 transition-all cursor-pointer ${selectedImageIndex === idx
-                      ? "border-[#FF4D2E] ring-2 ring-[#FF4D2E]/30 shadow-md scale-95"
-                      : "border-neutral-200 opacity-70 hover:opacity-100 hover:border-neutral-400"
+                    ? "border-[#FF4D2E] ring-2 ring-[#FF4D2E]/30 shadow-md scale-95"
+                    : "border-neutral-200 opacity-70 hover:opacity-100 hover:border-neutral-400"
                     }`}
                   aria-label={`View image ${idx + 1}`}
                 >
@@ -374,7 +374,7 @@ export function ProductDetailView({ product }: ProductDetailProps) {
           {/* Nationwide Delivery Stepper */}
           <div className="p-4 rounded-2xl border border-neutral-200/90 bg-neutral-50/70 space-y-3">
             <span className="text-[11px] font-bold tracking-widest uppercase text-neutral-800 block text-center">
-              Nationwide Delivery Timeline (Free Shipping)
+              Nationwide Delivery Timeline
             </span>
 
             <div className="grid grid-cols-3 gap-2 text-center relative">
@@ -436,13 +436,13 @@ export function ProductDetailView({ product }: ProductDetailProps) {
               )}
             </div>
 
-            {/* Tab 2: Free Shipping & COD Policy */}
+            {/* Tab 2: Delivery & COD Policy */}
             <div>
               <button
                 onClick={() => toggleAccordion("shipping")}
                 className="w-full px-4 py-3.5 flex items-center justify-between text-left font-bold text-neutral-900 uppercase tracking-wider bg-white hover:bg-neutral-50 transition cursor-pointer"
               >
-                <span>Free Shipping & 100% Cash on Delivery</span>
+                <span>Delivery & 100% Cash on Delivery</span>
                 <ChevronDown
                   className={`w-4 h-4 text-neutral-500 transition-transform ${openAccordion === "shipping" ? "rotate-180" : ""
                     }`}
@@ -451,7 +451,7 @@ export function ProductDetailView({ product }: ProductDetailProps) {
               {openAccordion === "shipping" && (
                 <div className="px-4 pb-4 pt-1 text-neutral-600 leading-relaxed space-y-2 bg-white">
                   <p>
-                    We deliver to <strong>all cities, towns, and villages across Pakistan</strong> with 100% Free Shipping on all orders.
+                    We deliver to <strong>all cities, towns, and villages across Pakistan</strong> with reliable delivery (Rs. 199) on all orders.
                   </p>
                   <p>
                     <strong>No advance payment required:</strong> Pay the exact cash amount directly to the courier delivery rider at your doorstep.
@@ -504,7 +504,7 @@ export function ProductDetailView({ product }: ProductDetailProps) {
                   <td className="p-3 text-center text-neutral-400">✕</td>
                 </tr>
                 <tr>
-                  <td className="p-3 font-medium text-neutral-800">Free Nationwide Shipping (All Orders)</td>
+                  <td className="p-3 font-medium text-neutral-800">Nationwide Express Delivery (All Orders)</td>
                   <td className="p-3 text-center text-emerald-600 font-bold">
                     <span className="inline-flex items-center justify-center w-4 h-4 rounded-full bg-black text-white text-[10px]">✓</span>
                   </td>

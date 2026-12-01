@@ -14,7 +14,7 @@ import { ChevronRight, ShieldCheck, Lock } from "lucide-react";
 
 export const metadata = {
   title: "Secure Checkout — ZappMart Pakistan",
-  description: "Complete your order with Cash on Delivery and free nationwide shipping across Pakistan.",
+  description: "Complete your order with Cash on Delivery and fast nationwide shipping across Pakistan.",
 };
 
 interface CheckoutPageProps {

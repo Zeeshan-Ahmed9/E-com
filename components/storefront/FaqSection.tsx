@@ -22,8 +22,8 @@ export function FaqSection() {
       a: "Orders are processed within 24 hours and delivered within 5–7 working days via premier courier partners (TCS, Leopard, PostEx, Trax) with live SMS and tracking updates.",
     },
     {
-      q: "4. Do you offer Cash on Delivery (COD) and Free Shipping?",
-      a: "Yes! Cash on Delivery (COD) is available nationwide with 100% Free Shipping on all products. No advance payment is needed—you pay the full amount in cash directly to the courier rider upon delivery at your doorstep.",
+      q: "4. Do you offer Cash on Delivery (COD) across Pakistan?",
+      a: "Yes! Cash on Delivery (COD) is available nationwide for all products with standard Rs. 199 delivery charges. No advance payment is needed—you pay cash directly to the courier rider upon delivery at your doorstep.",
     },
     {
       q: "5. Can I order or inquire directly on WhatsApp?",

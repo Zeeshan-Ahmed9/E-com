@@ -43,10 +43,10 @@ const POLICIES: Record<string, { title: string; subtitle: string; icon: any; con
   },
   shipping: {
     title: "Shipping & Delivery Policy",
-    subtitle: "100% Free Nationwide Delivery across Pakistan.",
+    subtitle: "Reliable Nationwide Delivery across Pakistan.",
     icon: Truck,
     content: [
-      "Free Nationwide Shipping: We are proud to offer 100% Free Shipping on all products to all cities, towns, and villages across Pakistan.",
+      "Nationwide Shipping: We deliver to all cities, towns, and villages across Pakistan with affordable Rs. 199 delivery charges.",
       "Estimated Delivery Time: Orders are processed within 24 hours. Standard doorstep delivery takes 5–7 working days via our premier courier partners (TCS, Leopard, Trax, PostEx).",
       "Cash on Delivery (COD): No advance payment is needed. You pay the exact order total in cash directly to the courier rider upon delivery at your doorstep.",
       "Order Tracking: Once dispatched, a live tracking ID will be sent via SMS and WhatsApp so you can monitor your parcel journey in real-time.",
@@ -59,7 +59,7 @@ const POLICIES: Record<string, { title: string; subtitle: string; icon: any; con
     icon: FileText,
     content: [
       "By placing an order on ZappMart, you agree to provide accurate and complete delivery details (recipient name, active phone number, complete address, and city).",
-      "Pricing: All prices listed are in Pakistani Rupees (PKR) and inclusive of free nationwide shipping.",
+      "Pricing: All prices listed are in Pakistani Rupees (PKR) with standard Rs. 199 delivery applied at checkout.",
       "Order Confirmation: We reserve the right to verify high-value orders via WhatsApp or phone call prior to courier dispatch.",
       "Doorstep Cash on Delivery: Customers are expected to receive their parcel and tender cash upon delivery. Refusing parcels without valid cause impacts courier logistics.",
       "Customer Care: For any disputes or inquiries, contact our dedicated customer support team at +92 324 5003393.",

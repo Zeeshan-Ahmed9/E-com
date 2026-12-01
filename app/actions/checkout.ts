@@ -81,7 +81,7 @@ export async function placeOrder(input: PlaceOrderInput): Promise<PlaceOrderResu
       (sum, item) => sum + Number(item.price) * Math.max(1, item.quantity),
       0
     );
-    const shippingFee = 0; // Free shipping nationwide
+    const shippingFee = 199; // Standard nationwide delivery charges
     const totalAmount = subtotal + shippingFee;
 
     // 3. Generate unique order number (e.g. ZM-8492)

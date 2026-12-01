@@ -169,14 +169,14 @@ export default async function ContactPage() {
               </div>
             </div>
 
-            {/* 100% Cash on Delivery & Free Shipping Box */}
+            {/* 100% Cash on Delivery & Fast Shipping Box */}
             <div className="flex items-start gap-3 p-4 rounded-xl bg-neutral-50 border border-neutral-200 text-neutral-700">
               <ShieldAlert className="w-5 h-5 text-neutral-900 shrink-0 mt-0.5" />
               <div className="text-xs leading-relaxed">
                 <strong className="text-neutral-900 font-bold block mb-0.5">
-                  100% Cash on Delivery & Free Shipping
+                  100% Cash on Delivery & Fast Shipping
                 </strong>
-                We offer free shipping on all products across Pakistan. No advance payment is required—simply pay cash to the courier when your order is delivered to your doorstep.
+                We offer Cash on Delivery on all products across Pakistan with standard Rs. 199 delivery. No advance payment is required—simply pay cash to the courier when your order is delivered to your doorstep.
               </div>
             </div>
           </div>

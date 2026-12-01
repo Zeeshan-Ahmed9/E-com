@@ -1,0 +1,15 @@
+{
+  "node": {
+    "40c60eda4a98f5264673284d8dbac5e432b98e984a": {
+      "workers": {
+        "app/checkout/page": {
+          "moduleId": "[project]/.next-internal/server/app/checkout/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions/checkout.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "exportedName": "placeOrder",
+      "filename": "app/actions/checkout.ts"
+    }
+  },
+  "edge": {}
+}

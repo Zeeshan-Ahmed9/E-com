@@ -122,7 +122,7 @@ export function Footer({ categories = [] }: FooterProps) {
               </li>
               <li>
                 <Link href="/policies/shipping" className="hover:text-white transition">
-                  Shipping Policy (100% Free Nationwide)
+                  Shipping & Delivery Policy
                 </Link>
               </li>
               <li>

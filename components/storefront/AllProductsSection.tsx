@@ -31,7 +31,7 @@ export function AllProductsSection({ products }: AllProductsSectionProps) {
           Trending Products
         </h2>
         <p className="text-xs sm:text-sm text-[#5B6478] mt-1 font-normal">
-          Handpicked winning essentials with 100% Cash on Delivery
+          Handpicked winning essentials with Cash on Delivery
         </p>
         <div className="w-14 h-1 rounded-full bg-gradient-to-r from-[#FF4D2E] to-[#FFB020] mx-auto mt-3" />
       </div>

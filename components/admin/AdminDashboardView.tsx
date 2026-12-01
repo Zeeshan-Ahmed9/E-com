@@ -289,18 +289,18 @@ export function AdminDashboardView({
           prev.map((p) =>
             p.id === editingProduct.id
               ? {
-                  ...p,
-                  name: formName,
-                  categoryId: formCategoryId,
-                  regularPrice: Number(formRegularPrice) || Number(formSalePrice),
-                  salePrice: Number(formSalePrice),
-                  stockQuantity: Number(formStock) || 0,
-                  description: formDescription,
-                  badge: formBadge || null,
-                  isFeatured: formIsFeatured,
-                  status: formStatus,
-                  images: updatedImages,
-                }
+                ...p,
+                name: formName,
+                categoryId: formCategoryId,
+                regularPrice: Number(formRegularPrice) || Number(formSalePrice),
+                salePrice: Number(formSalePrice),
+                stockQuantity: Number(formStock) || 0,
+                description: formDescription,
+                badge: formBadge || null,
+                isFeatured: formIsFeatured,
+                status: formStatus,
+                images: updatedImages,
+              }
               : p
           )
         );
@@ -588,11 +588,10 @@ export function AdminDashboardView({
           <div className="flex items-center gap-2">
             <button
               onClick={() => setActiveTab("products")}
-              className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all ${
-                activeTab === "products"
+              className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all ${activeTab === "products"
                   ? "bg-white text-black shadow-md"
                   : "bg-neutral-950 text-neutral-400 hover:text-white hover:bg-neutral-800"
-              }`}
+                }`}
             >
               <Package className="w-4 h-4" />
               <span>Products ({products.length})</span>
@@ -600,11 +599,10 @@ export function AdminDashboardView({
 
             <button
               onClick={() => setActiveTab("orders")}
-              className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all relative ${
-                activeTab === "orders"
+              className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all relative ${activeTab === "orders"
                   ? "bg-white text-black shadow-md"
                   : "bg-neutral-950 text-neutral-400 hover:text-white hover:bg-neutral-800"
-              }`}
+                }`}
             >
               <ShoppingCart className="w-4 h-4" />
               <span>Orders ({orders.length})</span>
@@ -771,13 +769,12 @@ export function AdminDashboardView({
                             {/* Stock Quantity */}
                             <td className="py-3.5 px-4">
                               <span
-                                className={`inline-flex items-center gap-1 font-semibold text-[11px] px-2 py-0.5 rounded-full ${
-                                  p.stockQuantity > 5
+                                className={`inline-flex items-center gap-1 font-semibold text-[11px] px-2 py-0.5 rounded-full ${p.stockQuantity > 5
                                     ? "bg-emerald-500/10 text-emerald-400"
                                     : p.stockQuantity > 0
-                                    ? "bg-amber-500/10 text-amber-400"
-                                    : "bg-red-500/10 text-red-400"
-                                }`}
+                                      ? "bg-amber-500/10 text-amber-400"
+                                      : "bg-red-500/10 text-red-400"
+                                  }`}
                               >
                                 {p.stockQuantity > 0 ? `${p.stockQuantity} in stock` : "Out of stock"}
                               </span>
@@ -788,11 +785,10 @@ export function AdminDashboardView({
                               <button
                                 onClick={() => handleToggleStatus(p)}
                                 disabled={isPending}
-                                className={`px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider transition-colors border ${
-                                  p.status === "ACTIVE"
+                                className={`px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider transition-colors border ${p.status === "ACTIVE"
                                     ? "bg-emerald-500/20 text-emerald-400 border-emerald-500/40 hover:bg-emerald-500/30"
                                     : "bg-neutral-800 text-neutral-400 border-neutral-700 hover:bg-neutral-700"
-                                }`}
+                                  }`}
                                 title="Click to toggle Active / Draft"
                               >
                                 {p.status}
@@ -873,11 +869,10 @@ export function AdminDashboardView({
                   <button
                     key={tab.key}
                     onClick={() => setOrderStatusFilter(tab.key)}
-                    className={`px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition-colors ${
-                      orderStatusFilter === tab.key
+                    className={`px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition-colors ${orderStatusFilter === tab.key
                         ? "bg-white text-black"
                         : "bg-neutral-900 text-neutral-400 hover:text-white"
-                    }`}
+                      }`}
                   >
                     {tab.label}
                   </button>
@@ -908,7 +903,7 @@ export function AdminDashboardView({
                   }
 
                   const waMessage = encodeURIComponent(
-                    `Hello ${order.customerName}! Thank you for placing your order (#${order.orderNumber}) with ZappMart. Total amount is Rs. ${order.totalAmount.toLocaleString()} via 100% Cash on Delivery with Free Nationwide Shipping. Your parcel will be delivered within 5-7 working days to: ${order.shippingAddress}, ${order.city}.`
+                    `Hello ${order.customerName}! Thank you for placing your order (#${order.orderNumber}) with ZappMart. Total amount is Rs. ${order.totalAmount.toLocaleString()} via Cash on Delivery (Shipping: Rs. 199). Your parcel will be delivered within 5-7 working days to: ${order.shippingAddress}, ${order.city}.`
                   );
 
                   return (
@@ -923,19 +918,18 @@ export function AdminDashboardView({
                             #{order.orderNumber}
                           </span>
                           <span
-                            className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider border ${
-                              order.orderStatus === "PENDING"
+                            className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider border ${order.orderStatus === "PENDING"
                                 ? "bg-amber-500/20 text-amber-400 border-amber-500/30"
                                 : order.orderStatus === "CONFIRMED"
-                                ? "bg-blue-500/20 text-blue-400 border-blue-500/30"
-                                : order.orderStatus === "PROCESSING"
-                                ? "bg-purple-500/20 text-purple-400 border-purple-500/30"
-                                : order.orderStatus === "SHIPPED"
-                                ? "bg-indigo-500/20 text-indigo-400 border-indigo-500/30"
-                                : order.orderStatus === "DELIVERED"
-                                ? "bg-emerald-500/20 text-emerald-400 border-emerald-500/30"
-                                : "bg-red-500/20 text-red-400 border-red-500/30"
-                            }`}
+                                  ? "bg-blue-500/20 text-blue-400 border-blue-500/30"
+                                  : order.orderStatus === "PROCESSING"
+                                    ? "bg-purple-500/20 text-purple-400 border-purple-500/30"
+                                    : order.orderStatus === "SHIPPED"
+                                      ? "bg-indigo-500/20 text-indigo-400 border-indigo-500/30"
+                                      : order.orderStatus === "DELIVERED"
+                                        ? "bg-emerald-500/20 text-emerald-400 border-emerald-500/30"
+                                        : "bg-red-500/20 text-red-400 border-red-500/30"
+                              }`}
                           >
                             {order.orderStatus}
                           </span>
@@ -1094,7 +1088,7 @@ export function AdminDashboardView({
                             </div>
                             <div className="flex justify-between text-neutral-400">
                               <span>Shipping</span>
-                              <span className="text-emerald-400 font-bold uppercase text-[10px]">Free</span>
+                              <span className="font-mono text-neutral-200">{formatPKR(order.shippingFee || 199)}</span>
                             </div>
                             <div className="border-t border-neutral-800 my-1 pt-1 flex justify-between font-bold text-white text-sm">
                               <span>Total</span>
@@ -1104,7 +1098,7 @@ export function AdminDashboardView({
 
                           <div className="bg-neutral-950 border border-neutral-800 rounded p-2 text-[10px] text-neutral-400 space-y-0.5">
                             <div>Method: <strong className="text-white">Cash on Delivery (100%)</strong></div>
-                            <div>Shipping: <strong className="text-emerald-400">FREE NATIONWIDE</strong></div>
+                            <div>Shipping: <strong className="text-neutral-200">Rs. 199 (Nationwide)</strong></div>
                             <div>Payable at Doorstep: <strong className="text-amber-300 font-bold">{formatPKR(order.totalAmount)}</strong></div>
                           </div>
                         </div>
@@ -1334,11 +1328,10 @@ export function AdminDashboardView({
                           {formImageUrls.map((url, idx) => (
                             <div
                               key={`${url}-${idx}`}
-                              className={`relative rounded-xl overflow-hidden border bg-neutral-950 aspect-square group flex flex-col justify-between ${
-                                idx === 0
+                              className={`relative rounded-xl overflow-hidden border bg-neutral-950 aspect-square group flex flex-col justify-between ${idx === 0
                                   ? "border-[#FF4D2E] ring-2 ring-[#FF4D2E]/40"
                                   : "border-neutral-800 hover:border-neutral-700"
-                              }`}
+                                }`}
                             >
                               <Image
                                 src={url}

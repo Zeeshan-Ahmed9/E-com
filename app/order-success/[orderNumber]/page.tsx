@@ -100,7 +100,7 @@ export default async function OrderSuccessPage({ params }: OrderSuccessProps) {
   const subtotal = Number(order.subtotal);
 
   // WhatsApp quick confirmation link
-  const waConfirmationText = `Hello ZappMart! I have placed an order.\n\n*Order Number:* #${order.orderNumber}\n*Customer:* ${order.customerName}\n*City:* ${order.city}\n*Total Amount:* ${formatPKR(totalAmount)}\n*Payment Method:* 100% Cash on Delivery (Free Shipping)\n\nPlease confirm dispatch of my parcel.`;
+  const waConfirmationText = `Hello ZappMart! I have placed an order.\n\n*Order Number:* #${order.orderNumber}\n*Customer:* ${order.customerName}\n*City:* ${order.city}\n*Total Amount:* ${formatPKR(totalAmount)}\n*Payment Method:* Cash on Delivery (Shipping: Rs. 199)\n\nPlease confirm dispatch of my parcel.`;
   const waUrl = `https://wa.me/923302867560?text=${encodeURIComponent(waConfirmationText)}`;
 
   return (
@@ -135,14 +135,14 @@ export default async function OrderSuccessPage({ params }: OrderSuccessProps) {
             </span>
           </p>
 
-          {/* 100% Cash on Delivery & Free Shipping Banner */}
+          {/* Cash on Delivery Banner */}
           <div className="mt-8 p-5 bg-emerald-50/90 border border-emerald-200/80 rounded-xl text-left">
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
               <div className="space-y-1">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-5 h-5 text-emerald-700 shrink-0" />
                   <h3 className="text-xs sm:text-sm font-bold text-emerald-950 uppercase tracking-tight">
-                    100% Cash on Delivery • Free Shipping Nationwide
+                    100% Cash on Delivery • Fast Nationwide Delivery
                   </h3>
                 </div>
                 <p className="text-[11px] sm:text-xs text-emerald-900 leading-relaxed max-w-xl">
@@ -271,8 +271,8 @@ export default async function OrderSuccessPage({ params }: OrderSuccessProps) {
 
                 <div className="flex justify-between text-neutral-600 items-center">
                   <span>Shipping Nationwide</span>
-                  <span className="bg-emerald-50 text-emerald-700 text-[10px] font-extrabold px-2 py-0.5 rounded uppercase">
-                    FREE
+                  <span className="font-semibold text-neutral-900 font-sans">
+                    {formatPKR(Number(order.shippingFee) || 199)}
                   </span>
                 </div>
 

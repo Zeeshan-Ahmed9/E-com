@@ -19,7 +19,7 @@ async function main() {
       id: "default",
       storeName: "ZappMart",
       announcementText:
-        "RS 300 ADVANCE PAYMENT REQUIRED FOR ORDER CONFIRMATION • FREE DELIVERY ACROSS PAKISTAN (5-7 WORKING DAYS) • OUTLET COMING SOON",
+        "FAST NATIONWIDE DELIVERY (5-7 WORKING DAYS) • 100% CASH ON DELIVERY AVAILABLE • OUTLET COMING SOON",
       marqueeSpeed: 22,
       whatsappNumber: "923302867560",
       outletBannerText:

@@ -92,7 +92,7 @@ export default async function HomePage() {
       <AnnouncementMarquee
         text={
           settings?.announcementText ||
-          "Assalamu Alaikum! 🚚 FREE delivery all over Pakistan 🇵🇰 • 100% Cash on Delivery Available ✨ • 7-Day Easy Replacement"
+          "🚚 Fast Nationwide Delivery (5-7 Working Days) • 100% Cash on Delivery Available ✨ • 7-Day Easy Replacement"
         }
       />
 

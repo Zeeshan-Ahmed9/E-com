@@ -1,6 +1,6 @@
 {
   "node": {
-    "0006ef5711f1496998b29385d5845a2374396970e1": {
+    "00ff9eafa7b6bf872dde982763df13293988bba296": {
       "workers": {
         "app/admin-panel-zm982x/page": {
           "moduleId": 2235,
@@ -10,7 +10,7 @@
       "exportedName": "getAdminDashboardData",
       "filename": "app/actions/admin.ts"
     },
-    "400cb84fe8269b66b4dcc4cea34257379e072a3a1c": {
+    "402f44b59c1c97b2312fb8fedc78861e1cb63b9ac4": {
       "workers": {
         "app/admin-panel-zm982x/page": {
           "moduleId": 2235,
@@ -20,7 +20,7 @@
       "exportedName": "createProduct",
       "filename": "app/actions/admin.ts"
     },
-    "401f13d51240434ada76e62b8d083eda402d1f0e63": {
+    "4045b644320b7114bd4148d9268f405879598ee218": {
       "workers": {
         "app/admin-panel-zm982x/page": {
           "moduleId": 2235,
@@ -30,7 +30,7 @@
       "exportedName": "deleteProduct",
       "filename": "app/actions/admin.ts"
     },
-    "4086262d0cdda45970013e0e05bbb004b4f24ff784": {
+    "40c9a4220f13d2f2644b0a3d4583d1f62e5a284de1": {
       "workers": {
         "app/admin-panel-zm982x/page": {
           "moduleId": 2235,
@@ -40,7 +40,7 @@
       "exportedName": "deleteOrder",
       "filename": "app/actions/admin.ts"
     },
-    "602cec2db07ee4b67c7fc4315b76c3bf394680e012": {
+    "6078aa5dd697e01cb1d45bc12a5ecb7d919645d25c": {
       "workers": {
         "app/admin-panel-zm982x/page": {
           "moduleId": 2235,
@@ -50,7 +50,7 @@
       "exportedName": "updateProduct",
       "filename": "app/actions/admin.ts"
     },
-    "604983645cef56c7aef564bf63939a3be9cb64b6a6": {
+    "60a44bc2fa203f7d788dd461d80de1880767c2dfa9": {
       "workers": {
         "app/admin-panel-zm982x/page": {
           "moduleId": 2235,
@@ -60,17 +60,7 @@
       "exportedName": "updateOrderStatus",
       "filename": "app/actions/admin.ts"
     },
-    "60c2e528e924e3c61b3f3b5bc8d508f05bcc2704a0": {
-      "workers": {
-        "app/admin-panel-zm982x/page": {
-          "moduleId": 2235,
-          "async": false
-        }
-      },
-      "exportedName": "toggleProductStatus",
-      "filename": "app/actions/admin.ts"
-    },
-    "60c5a3d3968013fdec6628880dee4db6a0fea0f4c4": {
+    "60a61330582714be8ba116a0b8087c755a7255934d": {
       "workers": {
         "app/admin-panel-zm982x/page": {
           "moduleId": 2235,
@@ -78,6 +68,16 @@
         }
       },
       "exportedName": "createCategory",
+      "filename": "app/actions/admin.ts"
+    },
+    "60ab419b3e32d5079f6c7e762861c53e8300e65b8d": {
+      "workers": {
+        "app/admin-panel-zm982x/page": {
+          "moduleId": 2235,
+          "async": false
+        }
+      },
+      "exportedName": "toggleProductStatus",
       "filename": "app/actions/admin.ts"
     }
   },
